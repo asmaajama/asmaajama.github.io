@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asmaa Jama — Computer Science Student & Developer</title>
+    <meta name="description" content="Asmaa Jama — Computer Science student at Effat University, Jeddah. Enterprise networking, data structures and full-stack web development.">
+    <meta name="theme-color" content="#FAF7F2">
+
+    <!-- Social previews -->
+    <meta property="og:title" content="Asmaa Jama — Portfolio">
+    <meta property="og:description" content="Computer Science student at Effat University. Networks, data structures and full-stack web apps.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/my-picture.jpeg">
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C1917'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='30' fill='%23D8BD96'%3EAJ%3C/text%3E%3C/svg%3E">
+
+    <!-- Set theme before paint to avoid a flash -->
+    <script>
+        (function () {
+            var saved = null;
+            try { saved = localStorage.getItem('theme'); } catch (e) {}
+            var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            document.documentElement.setAttribute('data-theme', saved || (dark ? 'dark' : 'light'));
+            document.documentElement.classList.add('js');
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo" aria-label="Asmaa Jama — home">
+                Asmaa Jama<span class="logo-dot" aria-hidden="true"></span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Main">
+                <ul class="nav-links">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#work" class="nav-link">Work</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#achievements" class="nav-link">Recognition</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="theme-toggle" aria-label="Switch to dark mode">
+                    <i class="fa-regular fa-moon" id="theme-icon" aria-hidden="true"></i>
+                </button>
+                <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="menu-bars" aria-hidden="true"><span></span><span></span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- ============ HERO ============ -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow reveal">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Open to Co-op internships · Jeddah, Saudi Arabia
+                    </p>
+
+                    <h1 class="hero-title reveal">
+                        Asmaa Jama<span class="hero-title-sub">builds <em>networks</em>, <em>systems</em> &amp; <em>web apps</em>.</span>
+                    </h1>
+
+                    <p class="hero-description reveal">
+                        Computer Science student at Effat University. My projects range from a multi-zone
+                        Cisco network to data structures written from scratch in C++ and a full-stack PHP and MySQL web app.
+                    </p>
+
+                    <div class="hero-cta-group reveal">
+                        <a href="#work" class="btn btn-primary">See my work <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+                        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+                    </div>
+
+                    <dl class="hero-stats reveal">
+                        <div class="stat">
+                            <dt>President's List</dt>
+                            <dd>2025–26</dd>
+                        </div>
+                        <div class="stat">
+                            <dt>Dean's List</dt>
+                            <dd>2024–25</dd>
+                        </div>
+                        <div class="stat">
+                            <dt>Academic scholarship</dt>
+                            <dd>50%</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="portrait-frame">
+                        <img src="images/my-picture.jpeg" alt="Portrait of Asmaa Jama at Effat University" width="1214" height="1280" fetchpriority="high">
+                    </div>
+                    <div class="floating-badge">
+                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                        <div>
+                            <strong>BSc Computer Science</strong>
+                            <span>Effat University · Class of 2028</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ ABOUT ============ -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-label">01 — About</span>
+                    <h2 class="section-title">Logic first, <em>detail</em> always.</h2>
+                </div>
+
+                <div class="about-grid">
+                    <figure class="about-photo reveal">
+                        <img src="images/my-picture-2.jpeg" alt="Headshot of Asmaa Jama" width="960" height="1280" loading="lazy">
+                    </figure>
+
+                    <div class="about-text">
+                        <p class="lead reveal">
+                            Hello, I'm Asmaa Jama, a Computer Science student at Effat University in Jeddah,
+                            expected to graduate in 2028.
+                        </p>
+                        <p class="reveal">
+                            Choosing a major was not an easy decision for me, but Computer Science has proven to be the
+                            right one. My studies have given me a foundation in both software development and computer
+                            networking, and I am particularly interested in how the two connect: how an application depends
+                            on the infrastructure beneath it, and how careful design on both sides makes a system reliable.
+                        </p>
+                        <p class="reveal">
+                            Through my coursework I have designed an enterprise network as part of a team, implemented data
+                            structures from scratch in C++, and developed a full-stack web application with PHP and MySQL.
+                            In each project I aim for clean, readable code and systems that keep working when something goes
+                            wrong. My academic results have placed me on both the Dean's List and the President's List, and
+                            I speak English, Arabic and Somali.
+                        </p>
+                        <p class="reveal">
+                            I am currently seeking a Co-op internship where I can apply what I have learned, grow alongside
+                            an experienced team, and build toward a career doing work I genuinely enjoy and feel confident in.
+                        </p>
+
+                        <div class="focus-list reveal">
+                            <div class="focus-item">
+                                <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
+                                <div>
+                                    <h3>Infrastructure</h3>
+                                    <p>Cisco topology design, RIPv2 routing, DHCP/DNS services and packet analysis.</p>
+                                </div>
+                            </div>
+                            <div class="focus-item">
+                                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                                <div>
+                                    <h3>Development</h3>
+                                    <p>Data structures, object-oriented programming and full-stack web applications.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ WORK ============ -->
+        <section id="work" class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-label">02 — Selected work</span>
+                    <h2 class="section-title">Things I've <em>built</em>.</h2>
+                </div>
+
+                <!-- Featured project -->
+                <article class="featured-project reveal">
+                    <div class="featured-visual">
+                        <svg class="topology" viewBox="0 0 520 360" role="img" aria-label="Network diagram: three routers in a partial mesh connecting the Admin, Reception, Second Floor and Server Room zones">
+                            <g class="topo-lan">
+                                <line x1="100" y1="80" x2="150" y2="80"/>
+                                <line x1="100" y1="220" x2="150" y2="220"/>
+                                <line x1="370" y1="150" x2="315" y2="280"/>
+                                <line x1="370" y1="150" x2="455" y2="236"/>
+                            </g>
+                            <g class="topo-links">
+                                <line x1="150" y1="80" x2="150" y2="220"/>
+                                <line x1="150" y1="80" x2="370" y2="150"/>
+                                <line x1="150" y1="220" x2="370" y2="150"/>
+                            </g>
+                            <g class="topo-pulse">
+                                <circle r="4"><animateMotion dur="3.2s" repeatCount="indefinite" path="M100,80 L150,80 L370,150 L455,236"/></circle>
+                                <circle r="4"><animateMotion dur="3.8s" repeatCount="indefinite" path="M100,220 L150,220 L150,80 L370,150 L315,280"/></circle>
+                            </g>
+                            <g class="topo-subnet">
+                                <text x="186" y="154">10.0.0.0</text>
+                                <text x="262" y="104">12.0.0.0</text>
+                                <text x="262" y="208">11.0.0.0</text>
+                            </g>
+                            <g class="topo-router">
+                                <circle cx="150" cy="80" r="22"/><circle cx="150" cy="220" r="22"/><circle cx="370" cy="150" r="22"/>
+                            </g>
+                            <g class="topo-label">
+                                <text x="150" y="85">R1</text><text x="150" y="225">R2</text><text x="370" y="155">R0</text>
+                            </g>
+                            <g class="topo-node">
+                                <rect x="8" y="60" width="92" height="40" rx="5"/>
+                                <rect x="8" y="200" width="92" height="40" rx="5"/>
+                                <rect x="255" y="280" width="120" height="40" rx="5"/>
+                                <rect x="400" y="236" width="112" height="40" rx="5"/>
+                            </g>
+                            <g class="topo-zone">
+                                <text x="54" y="77">Admin</text>
+                                <text x="54" y="217">Reception</text>
+                                <text x="315" y="297">Second Floor</text>
+                                <text x="456" y="253">Server Room</text>
+                            </g>
+                            <g class="topo-small">
+                                <text x="54" y="91">192.168.3.0</text>
+                                <text x="54" y="231">192.168.2.0</text>
+                                <text x="315" y="311">192.168.4.0 · VoIP</text>
+                                <text x="456" y="267">DHCP · DNS · Web</text>
+                                <text x="260" y="350">3 × Cisco 1841 · partial-mesh core · RIPv2</text>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div class="featured-content">
+                        <span class="project-kicker">Featured · Team project · Computer Networks</span>
+                        <h3 class="featured-title">Nexus Solutions HQ Network</h3>
+                        <p>
+                            A four-person team project for CS2091: a multi-zone network in Cisco Packet Tracer for a
+                            professional services firm of about 50 users. The core is a partial mesh, so if one link
+                            fails, RIPv2 reroutes traffic through the third router.
+                        </p>
+                        <ul class="check-list">
+                            <li>Partial-mesh core of three Cisco 1841 routers over serial links</li>
+                            <li>Four zones on Cisco 2960 switches: Admin, Reception, Second Floor and Server Room</li>
+                            <li>Central DHCP, DNS and web servers, wireless access points and a VoIP phone</li>
+                        </ul>
+                        <ul class="tag-list" aria-label="Technologies">
+                            <li>Cisco Packet Tracer</li><li>RIPv2</li><li>DHCP / DNS</li><li>Wireless</li><li>VoIP</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button class="btn btn-primary btn-sm" data-project="nexus">Read case study</button>
+                            <a href="https://github.com/asmaajama/cn-project" target="_blank" rel="noopener noreferrer" class="text-link">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> Source
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Other projects -->
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-visual visual-terminal" aria-hidden="true">
+                            <div class="term-bar"><span></span><span></span><span></span><em>projectcode.cpp</em></div>
+<pre class="term-body"><span class="t-prompt">$</span> ./project
+Enter postfix expression: <span class="t-in">2 3 4 * +</span>
+<span class="t-ok">Result = 14</span>
+<span class="t-prompt">$</span> ./project
+Enter postfix expression: <span class="t-in">8 0 /</span>
+<span class="t-err">Error: division by zero</span></pre>
+                        </div>
+                        <div class="project-body">
+                            <span class="project-kicker">Data Structures · C++</span>
+                            <h3 class="project-title">Postfix Expression Evaluator</h3>
+                            <p>Splits an expression into tokens in a circular queue, then evaluates them with a stack. I wrote both structures from scratch instead of using the STL.</p>
+                            <ul class="tag-list"><li>C++</li><li>Stack</li><li>Circular queue</li><li>O(n)</li></ul>
+                            <div class="project-actions">
+                                <button class="text-link" data-project="postfix">Case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                                <a href="https://github.com/asmaajama/postfix-expression-evaluator" target="_blank" rel="noopener noreferrer" class="text-link"><i class="fa-brands fa-github" aria-hidden="true"></i> Source</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-visual visual-app" aria-hidden="true">
+                            <div class="app-window">
+                                <div class="app-nav"><b>🌿 Recipe Haven</b><span>Browse</span><span>Favorites</span></div>
+                                <p class="app-heading">Explore Recipes</p>
+                                <div class="app-grid">
+                                    <div class="app-card"><i></i><b>Butter Chicken</b></div>
+                                    <div class="app-card"><i></i><b>Greek Salad</b></div>
+                                    <div class="app-card"><i></i><b>Spicy Ramen</b></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <span class="project-kicker">Full-Stack Web · PHP</span>
+                            <h3 class="project-title">Recipe Haven</h3>
+                            <p>A recipe-sharing site where users sign up, post recipes with photos, edit or delete their own, and save favorites. Admins can manage any recipe.</p>
+                            <ul class="tag-list"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Sessions</li></ul>
+                            <div class="project-actions">
+                                <button class="text-link" data-project="recipe">Case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                                <a href="https://github.com/asmaajama/recipe_app" target="_blank" rel="noopener noreferrer" class="text-link"><i class="fa-brands fa-github" aria-hidden="true"></i> Source</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-visual visual-terminal" aria-hidden="true">
+                            <div class="term-bar"><span></span><span></span><span></span><em>project1.cpp</em></div>
+<pre class="term-body">Enter your choice: <span class="t-in">2</span>
+Enter account number: <span class="t-in">1000</span>
+Enter amount to deposit: $<span class="t-in">500</span>
+<span class="t-ok">Deposit successful. New balance: $500.00</span>
+<span class="t-dim">Account data saved successfully.</span></pre>
+                        </div>
+                        <div class="project-body">
+                            <span class="project-kicker">Systems · C++</span>
+                            <h3 class="project-title">Bank Account Management System</h3>
+                            <p>A menu-driven console app for opening accounts, depositing, withdrawing and checking balances. Every change is saved to a file, so the data is still there after a restart.</p>
+                            <ul class="tag-list"><li>C++</li><li>File I/O</li><li>MinGW-w64</li></ul>
+                            <div class="project-actions">
+                                <button class="text-link" data-project="bank">Case study <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+                                <a href="https://github.com/asmaajama/bank-account-management-cpp" target="_blank" rel="noopener noreferrer" class="text-link"><i class="fa-brands fa-github" aria-hidden="true"></i> Source</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+<!-- ============ SKILLS ============ -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-label">03 — Toolkit</span>
+                    <h2 class="section-title">What I <em>work</em> with.</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-group reveal">
+                        <h3><span class="skill-num">a.</span> Languages</h3>
+                        <ul>
+                            <li>C++</li><li>Java</li><li>JavaScript</li><li>PHP</li><li>Python</li><li>SQL</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3><span class="skill-num">b.</span> Web</h3>
+                        <ul>
+                            <li>HTML5 &amp; CSS3</li><li>React.js</li><li>Node.js</li><li>Tailwind CSS</li><li>MySQL</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group reveal">
+                        <h3><span class="skill-num">c.</span> Networking &amp; tools</h3>
+                        <ul>
+                            <li>Cisco Packet Tracer</li><li>RIPv2 routing</li><li>DHCP &amp; DNS</li><li>TCP/IP &amp; TLS</li><li>Wireshark</li><li>Git &amp; GitHub</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ ACHIEVEMENTS ============ -->
+        <section id="achievements" class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-label">04 — Recognition</span>
+                    <h2 class="section-title">Academic <em>honors</em>.</h2>
+                </div>
+
+                <ol class="honors-list">
+                    <li class="honor reveal">
+                        <span class="honor-year">2025–26</span>
+                        <div class="honor-icon"><i class="fa-solid fa-trophy" aria-hidden="true"></i></div>
+                        <div class="honor-text">
+                            <h3>President's List</h3>
+                            <p>Honored for exceptional academic achievement and continued excellence.</p>
+                        </div>
+                    </li>
+                    <li class="honor reveal">
+                        <span class="honor-year">2024–25</span>
+                        <div class="honor-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                        <div class="honor-text">
+                            <h3>Dean's List</h3>
+                            <p>Recognized for outstanding academic performance at Effat University.</p>
+                        </div>
+                    </li>
+                    <li class="honor reveal">
+                        <span class="honor-year">Scholarship</span>
+                        <div class="honor-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+                        <div class="honor-text">
+                            <h3>50% Academic Scholarship</h3>
+                            <p>Awarded in recognition of academic potential and achievement.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============ BEYOND THE CLASSROOM ============ -->
+        <section id="beyond" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-label">05 — Beyond the classroom</span>
+                    <h2 class="section-title">Learning <em>outside</em> lectures.</h2>
+                </div>
+
+                <div class="beyond-grid">
+                    <article class="beyond-card reveal">
+                        <div class="beyond-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+                        <span class="project-kicker">Hackathon</span>
+                        <h3>Maida Hackathon</h3>
+                        <p>Took part as a member of a student team, designing and submitting a solution under a tight deadline.</p>
+                    </article>
+
+                    <article class="beyond-card reveal">
+                        <div class="beyond-icon"><i class="fa-solid fa-language" aria-hidden="true"></i></div>
+                        <span class="project-kicker">Languages</span>
+                        <h3>Trilingual</h3>
+                        <ul class="lang-list">
+                            <li><span>English</span><span class="lang-level">Native</span></li>
+                            <li><span>Arabic</span><span class="lang-level">Intermediate</span></li>
+                            <li><span>Somali</span><span class="lang-level">Intermediate</span></li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="certs reveal">
+                    <div class="certs-head">
+                        <div class="beyond-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+                        <div>
+                            <h3>Certifications</h3>
+                            <p>Coursera courses I've completed alongside my degree. Each one can be verified on Coursera.</p>
+                        </div>
+                    </div>
+                    <h4 class="cert-group">Programming</h4>
+                    <ul class="cert-list">
+                        <li class="cert">
+                            <div class="cert-main">
+                                <h4>Python Data Structures</h4>
+                                <span>University of Michigan</span>
+                            </div>
+                            <span class="cert-date">Dec 2024</span>
+                            <a href="https://coursera.org/verify/B6XADYAWO8KZ" target="_blank" rel="noopener noreferrer" class="text-link cert-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </li>
+                        <li class="cert">
+                            <div class="cert-main">
+                                <h4>Programming for Everybody (Getting Started with Python)</h4>
+                                <span>University of Michigan</span>
+                            </div>
+                            <span class="cert-date">Nov 2024</span>
+                            <a href="https://coursera.org/verify/HIJ5RFUVR4B6" target="_blank" rel="noopener noreferrer" class="text-link cert-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </li>
+                    </ul>
+                    <h4 class="cert-group">Business &amp; strategy</h4>
+                    <ul class="cert-list">
+                        <li class="cert">
+                            <div class="cert-main">
+                                <h4>Intellectual Property as Competitive Advantage for Companies</h4>
+                                <span>EDHEC Business School</span>
+                            </div>
+                            <span class="cert-date">Nov 2026</span>
+                            <a href="https://coursera.org/verify/YARJ8Q6HB71F" target="_blank" rel="noopener noreferrer" class="text-link cert-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </li>
+                        <li class="cert">
+                            <div class="cert-main">
+                                <h4>Business Strategy: Business Model Canvas Analysis with Miro</h4>
+                                <span>Coursera guided project</span>
+                            </div>
+                            <span class="cert-date">Nov 2026</span>
+                            <a href="https://coursera.org/verify/U1XSV77NKDDM" target="_blank" rel="noopener noreferrer" class="text-link cert-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </li>
+                        <li class="cert">
+                            <div class="cert-main">
+                                <h4>Create a Business Mind Map with Coggle</h4>
+                                <span>Coursera guided project</span>
+                            </div>
+                            <span class="cert-date">Nov 2026</span>
+                            <a href="https://coursera.org/verify/17Z8P35Q55PE" target="_blank" rel="noopener noreferrer" class="text-link cert-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </li>
+                        <li class="cert">
+                            <div class="cert-main">
+                                <h4>Design Brainstorming Diagrams for Businesses with Creately</h4>
+                                <span>Coursera guided project</span>
+                            </div>
+                            <span class="cert-date">Nov 2026</span>
+                            <a href="https://coursera.org/verify/JRREKVOTYR28" target="_blank" rel="noopener noreferrer" class="text-link cert-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </li>
+                    </ul>
+                    <h4 class="cert-group">Professional skills</h4>
+                    <ul class="cert-list">
+                        <li class="cert">
+                            <div class="cert-main">
+                                <h4>Personal Productivity, Time Management and Prioritization</h4>
+                                <span>Starweaver</span>
+                            </div>
+                            <span class="cert-date">Nov 2024</span>
+                            <a href="https://coursera.org/verify/6PEZ7BL4IL6L" target="_blank" rel="noopener noreferrer" class="text-link cert-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </li>
+                        <li class="cert">
+                            <div class="cert-main">
+                                <h4>Digital Tools and Well-Being</h4>
+                                <span>Arizona State University</span>
+                            </div>
+                            <span class="cert-date">Nov 2024</span>
+                            <a href="https://coursera.org/verify/V56RI9L8LD5E" target="_blank" rel="noopener noreferrer" class="text-link cert-verify">Verify <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT ============ -->
+        <section id="contact" class="section section-alt contact">
+            <div class="container contact-inner">
+                <span class="section-label reveal">06 — Contact</span>
+                <h2 class="contact-title reveal">Looking for a Co-op intern?<br><em>Let's talk.</em></h2>
+                <p class="contact-body reveal">I'm available for Co-op internships and technical collaborations. Email is the fastest way to reach me.</p>
+
+                <div class="email-row reveal">
+                    <a href="mailto:asmaa.j2006@gmail.com" class="email-link">asmaa.j2006@gmail.com</a>
+                    <button class="icon-btn copy-btn" id="copy-email" data-email="asmaa.j2006@gmail.com" aria-label="Copy email address">
+                        <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <div class="contact-links reveal">
+                    <a href="https://www.linkedin.com/in/asmaa-jama-9a49112a7/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/asmaajama" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year">2026</span> Asmaa Jama. Designed &amp; built by me.</p>
+            <a href="#home" class="text-link">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+
+    <!-- ============ PROJECT MODAL ============ -->
+    <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-window" role="document">
+            <button class="icon-btn modal-close" data-close aria-label="Close">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <span class="project-kicker" id="modal-kicker"></span>
+            <h3 class="modal-title" id="modal-title"></h3>
+            <p class="modal-meta" id="modal-meta"></p>
+            <p class="modal-summary" id="modal-summary"></p>
+            <figure class="modal-figure" id="modal-figure" hidden>
+                <img id="modal-img" alt="">
+                <figcaption id="modal-caption"></figcaption>
+            </figure>
+            <h4 class="modal-subhead" id="modal-subhead">What I built</h4>
+            <ul class="check-list" id="modal-points"></ul>
+            <ul class="tag-list" id="modal-tags"></ul>
+            <a class="btn btn-primary btn-sm" id="modal-link" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub
+            </a>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
