@@ -8,6 +8,29 @@ const $$ = (sel) => document.querySelectorAll(sel);
 
 /* ---------- Project data (used by the case-study modal) ---------- */
 const projects = {
+    lootcity: {
+        kicker: 'Software Engineering · CS3151',
+        meta: 'Team project with Walae Darif and Nafisa Al Hasan · Accepted for the AI Day Poster Exhibition',
+        title: 'LootCity: Gamified Municipal Discovery Engine',
+        summary: 'Local cafés, shops and cultural sites have no cheap, measurable way to turn passers-by into repeat visitors, and explorers have no reliable way to find good spots or be rewarded for visiting them. LootCity is our answer: a zero-install Progressive Web App that turns real visits into a collecting game that both players and merchants can trust.',
+        image: 'images/lootcity-cards.jpg',
+        caption: 'Card inventory from the prototype',
+        imageClass: 'is-phone',
+        subhead: 'What we delivered',
+        points: [
+            'My role: project manager for phases 2 and 4, and co-lead on the requirements, use cases, architecture and data model, UI wireframes and the test plan',
+            'Check-ins are verified against a 15 m geofence plus a venue QR code that rotates every 30 seconds, so rewards cannot be farmed from a distance',
+            'Collectible cards in four rarities, venue card sets that unlock badges and coupons, and atomic one-for-one trades in each venue\'s trade shop',
+            'Reviews that only verified visitors can write, and a weekly leaderboard with four privacy levels',
+            'Merchant portal for creating cards, running campaigns and tracking visits and redemptions; admin console for issuing venue QR codes, reviewing spoofing alerts and moderating reviews',
+            'AI design: a PostGIS distance query plus a weighted scoring recommender, an LLM for plain-language search and review flagging, and Isolation Forest anomaly detection against GPS spoofing',
+            'A 134-page SRS covering a market and feasibility study, SDG and Vision 2030 alignment, a literature review, 55 SMART functional and 13 non-functional requirements, 15 use cases, C4 architecture, design patterns, class and ER diagrams, and a usability evaluation',
+            'A clickable front-end prototype with 120+ screens for phone and laptop, with simulated check-ins, payments and anti-cheat results'
+        ],
+        tags: ['Requirements engineering', 'UML', 'C4 model', 'Design patterns', 'UI/UX', 'PWA', 'AI design'],
+        demo: 'https://asmaajama.github.io/LootCity-Demo/',
+        url: 'https://github.com/asmaajama/LootCity-Demo'
+    },
     nexus: {
         kicker: 'Computer Networks · CS2091',
         meta: 'Team project with Basma Elfaki, Walae Darif and Nafisa Mahmudulhasan',
@@ -166,7 +189,7 @@ function openModal(key) {
     $('#modal-summary').textContent = p.summary;
     $('#modal-meta').textContent = p.meta || '';
     $('#modal-meta').hidden = !p.meta;
-    $('#modal-subhead').textContent = p.meta ? 'What we built' : 'What I built';
+    $('#modal-subhead').textContent = p.subhead || (p.meta ? 'What we built' : 'What I built');
 
     const fig = $('#modal-figure');
     if (p.image) {
@@ -184,7 +207,11 @@ function openModal(key) {
     const tags = $('#modal-tags');
     tags.replaceChildren(...p.tags.map((t) => Object.assign(document.createElement('li'), { textContent: t })));
 
-    $('#modal-link').href = p.url;
+    $('#modal-link').hidden = !p.url;
+    if (p.url) $('#modal-link').href = p.url;
+    $('#modal-demo').hidden = !p.demo;
+    if (p.demo) $('#modal-demo').href = p.demo;
+    $('#modal-figure').classList.toggle('is-phone', p.imageClass === 'is-phone');
 
     lastFocused = document.activeElement;
     modal.hidden = false;
