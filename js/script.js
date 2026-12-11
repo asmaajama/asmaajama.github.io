@@ -10,7 +10,7 @@ const $$ = (sel) => document.querySelectorAll(sel);
 const projects = {
     lootcity: {
         kicker: 'Software Engineering · CS3151',
-        meta: 'Team project with Walae Darif and Nafisa Al Hasan · Accepted for the AI Day Poster Exhibition',
+        meta: 'Team project with Walae Darif and Nafisa Al Hasan · Selected to present at the AI Day Poster Exhibition',
         title: 'LootCity: Gamified Municipal Discovery Engine',
         summary: 'Local cafés, shops and cultural sites have no cheap, measurable way to turn passers-by into repeat visitors, and explorers have no reliable way to find good spots or be rewarded for visiting them. LootCity is our answer: a zero-install Progressive Web App that turns real visits into a collecting game that both players and merchants can trust.',
         image: 'images/lootcity-cards.jpg',
