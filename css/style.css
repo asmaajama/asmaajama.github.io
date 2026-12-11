@@ -549,6 +549,53 @@ em { font-style: italic; }
 .topo-label text { fill: var(--bg); font-size: 13px; font-weight: 500; }
 .topo-small text { fill: var(--ink-3); font-size: 9.5px; }
 
+.featured-reverse .featured-visual { order: 2; }
+
+/* LootCity phone showcase */
+.loot-visual {
+    background:
+        radial-gradient(circle at 50% 40%, rgba(43, 181, 160, 0.35), transparent 60%),
+        #10121C;
+    overflow: hidden;
+}
+.phone-stack {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    height: 400px;
+}
+.featured-visual .phone {
+    position: absolute;
+    top: 50%;
+    width: 200px;
+    height: auto;
+    object-fit: initial;
+    border-radius: 22px;
+    border: 3px solid #2A2F4A;
+    box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.8);
+    transition: transform 0.7s var(--ease);
+}
+.featured-visual .phone-center { left: 50%; transform: translate(-50%, -50%); z-index: 2; width: 220px; }
+.featured-visual .phone-left { left: 6%; transform: translateY(-46%) rotate(-7deg); opacity: 0.85; }
+.featured-visual .phone-right { right: 6%; transform: translateY(-46%) rotate(7deg); opacity: 0.85; }
+.featured-loot:hover .featured-visual .phone-left { transform: translate(-10px, -48%) rotate(-9deg); }
+.featured-loot:hover .featured-visual .phone-right { transform: translate(10px, -48%) rotate(9deg); }
+.featured-loot:hover .featured-visual .phone-center { transform: translate(-50%, -52%); }
+
+.award-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    align-self: flex-start;
+    margin-bottom: 1.1rem;
+    padding: 0.4rem 0.85rem;
+    border-radius: 8px;
+    background: var(--gold-soft);
+    color: var(--gold-text) !important;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
 .featured-content { padding: 3rem; display: flex; flex-direction: column; justify-content: center; }
 .featured-title {
     font-family: var(--serif);
@@ -928,6 +975,10 @@ em { font-style: italic; }
     color: var(--ink-3);
 }
 .modal-window .tag-list { margin-bottom: 2rem; }
+.modal-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.modal-figure.is-phone { background: #10121C; border-radius: 12px; padding: 1.2rem; text-align: center; }
+.modal-figure.is-phone img { width: 220px; margin: 0 auto; border: 3px solid #2A2F4A; border-radius: 20px; background: none; }
+.modal-figure.is-phone figcaption { color: #9499B7; }
 
 @keyframes fade { from { opacity: 0; } }
 @keyframes rise { from { opacity: 0; transform: translateY(24px); } }
@@ -955,6 +1006,7 @@ em { font-style: italic; }
 @media (max-width: 1024px) {
     .projects-grid { grid-template-columns: 1fr 1fr; }
     .featured-project { grid-template-columns: 1fr; }
+    .featured-reverse .featured-visual { order: 0; }
     .featured-visual { min-height: 300px; }
 }
 
@@ -1010,6 +1062,11 @@ em { font-style: italic; }
     .floating-badge { right: -1rem; bottom: -1.2rem; }
     .featured-content { padding: 2rem 1.5rem; }
     .featured-visual { padding: 1.2rem; min-height: 240px; }
+    .phone-stack { height: 330px; }
+    .featured-visual .phone { width: 128px; border-radius: 16px; }
+    .featured-visual .phone-center { width: 148px; }
+    .featured-visual .phone-left { left: 0; }
+    .featured-visual .phone-right { right: 0; }
     .honor { grid-template-columns: 52px 1fr; row-gap: 0.6rem; }
     .honor-year { grid-column: 1 / -1; }
     .certs { padding: 1.8rem 1.4rem; }
