@@ -81,8 +81,9 @@
                     </h1>
 
                     <p class="hero-description reveal">
-                        Computer Science student at Effat University. My projects range from a multi-zone
-                        Cisco network to data structures written from scratch in C++ and a full-stack PHP and MySQL web app.
+                        Computer Science student at Effat University. My work includes LootCity, a gamified
+                        city-discovery app, a multi-zone Cisco network, data structures written from scratch in C++
+                        and a full-stack PHP and MySQL web app.
                     </p>
 
                     <div class="hero-cta-group reveal">
@@ -147,7 +148,8 @@
                             on the infrastructure beneath it, and how careful design on both sides makes a system reliable.
                         </p>
                         <p class="reveal">
-                            Through my coursework I have designed an enterprise network as part of a team, implemented data
+                            Through my coursework I have co-led the requirements and design of LootCity, a gamified city-discovery app
+                            accepted for Effat's AI Day Poster Exhibition, designed an enterprise network as part of a team, implemented data
                             structures from scratch in C++, and developed a full-stack web application with PHP and MySQL.
                             In each project I aim for clean, readable code and systems that keep working when something goes
                             wrong. My academic results have placed me on both the Dean's List and the President's List, and
@@ -187,8 +189,47 @@
                     <h2 class="section-title">Things I've <em>built</em>.</h2>
                 </div>
 
-                <!-- Featured project -->
-                <article class="featured-project reveal">
+                <!-- Featured project: LootCity -->
+                <article class="featured-project featured-loot reveal">
+                    <div class="featured-visual loot-visual">
+                        <div class="phone-stack" aria-hidden="true">
+                            <img class="phone phone-left" src="images/lootcity-welcome.jpg" alt="" loading="lazy" width="585" height="1266">
+                            <img class="phone phone-center" src="images/lootcity-home.jpg" alt="" loading="lazy" width="585" height="1266">
+                            <img class="phone phone-right" src="images/lootcity-checkin.jpg" alt="" loading="lazy" width="585" height="1266">
+                        </div>
+                    </div>
+
+                    <div class="featured-content">
+                        <span class="project-kicker">Featured · Team project · Software Engineering</span>
+                        <h3 class="featured-title">LootCity</h3>
+                        <p class="award-pill"><i class="fa-solid fa-award" aria-hidden="true"></i> Accepted for the AI Day Poster Exhibition, Effat University</p>
+                        <p>
+                            A gamified city-discovery web app. Players check in at local cafés, shops and cultural sites
+                            with GPS and a rotating QR code, collect cards, trade them and redeem real perks, while
+                            merchants see analytics on verified visits.
+                        </p>
+                        <ul class="check-list">
+                            <li>134-page requirements specification: 55 SMART functional requirements, 15 use cases, UML, C4 architecture and ER design</li>
+                            <li>Clickable prototype with 120+ screens: player app, merchant portal and admin console</li>
+                            <li>AI design: a venue recommender, LLM search and review flagging, and GPS-spoofing detection</li>
+                        </ul>
+                        <ul class="tag-list" aria-label="Skills">
+                            <li>Requirements</li><li>UML</li><li>C4 model</li><li>UI/UX</li><li>PWA</li><li>AI design</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button class="btn btn-primary btn-sm" data-project="lootcity">Read case study</button>
+                            <a href="https://asmaajama.github.io/LootCity-Demo/" target="_blank" rel="noopener noreferrer" class="text-link">
+                                <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> Live demo
+                            </a>
+                            <a href="https://github.com/asmaajama/LootCity-Demo" target="_blank" rel="noopener noreferrer" class="text-link">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> Source
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Featured project: Nexus -->
+                <article class="featured-project featured-reverse reveal">
                     <div class="featured-visual">
                         <svg class="topology" viewBox="0 0 520 360" role="img" aria-label="Network diagram: three routers in a partial mesh connecting the Admin, Reception, Second Floor and Server Room zones">
                             <g class="topo-lan">
@@ -240,7 +281,7 @@
                     </div>
 
                     <div class="featured-content">
-                        <span class="project-kicker">Featured · Team project · Computer Networks</span>
+                        <span class="project-kicker">Team project · Computer Networks</span>
                         <h3 class="featured-title">Nexus Solutions HQ Network</h3>
                         <p>
                             A four-person team project for CS2091: a multi-zone network in Cisco Packet Tracer for a
@@ -376,6 +417,14 @@ Enter amount to deposit: $<span class="t-in">500</span>
                 </div>
 
                 <ol class="honors-list">
+                    <li class="honor reveal">
+                        <span class="honor-year">2026</span>
+                        <div class="honor-icon"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                        <div class="honor-text">
+                            <h3>AI Day Poster Exhibition</h3>
+                            <p>Our project LootCity was accepted for the AI Day Poster Exhibition at Effat University.</p>
+                        </div>
+                    </li>
                     <li class="honor reveal">
                         <span class="honor-year">2025–26</span>
                         <div class="honor-icon"><i class="fa-solid fa-trophy" aria-hidden="true"></i></div>
@@ -569,9 +618,14 @@ Enter amount to deposit: $<span class="t-in">500</span>
             <h4 class="modal-subhead" id="modal-subhead">What I built</h4>
             <ul class="check-list" id="modal-points"></ul>
             <ul class="tag-list" id="modal-tags"></ul>
-            <a class="btn btn-primary btn-sm" id="modal-link" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub
-            </a>
+            <div class="modal-actions">
+                <a class="btn btn-primary btn-sm" id="modal-demo" target="_blank" rel="noopener" hidden>
+                    <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> Try the live demo
+                </a>
+                <a class="btn btn-ghost btn-sm" id="modal-link" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub
+                </a>
+            </div>
         </div>
     </div>
 
